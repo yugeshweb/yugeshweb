@@ -24,9 +24,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/tailwind-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/tailwind-light.svg" alt="Tailwind CSS" height="30"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/vite-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/vite-light.svg" alt="Vite" height="30"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/threejs-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/threejs-light.svg" alt="Three.js" height="30"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/gsap-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/gsap-light.svg" alt="GSAP" height="30"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/framermotion-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/framermotion-light.svg" alt="Framer Motion" height="30"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/tanstackquery-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/tanstackquery-light.svg" alt="TanStack Query" height="30"></picture>
 </td>
 </tr>
 <tr>

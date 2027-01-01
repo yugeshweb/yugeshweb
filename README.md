@@ -1,96 +1,84 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/header-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/header-light.svg" alt="ASCII art of a dandelion with its seeds blowing in the wind" width="100%"></picture>
 
-</div>
+### Tech stack
 
-<br/>
-
-<table align="center">
+<table>
 <tr>
-<td valign="top" width="60%">
-
-```yaml
-# ~/profile.yaml
-name:      Yugesh
-role:      Product Design · Web Dev · Cybersecurity
-focus:     Web Applications / APIs / Developer Tools
-stack:     JavaScript · TypeScript · Python · C/C++ · Java
-status:    building cool, clean, useful stuff
-motto:     "ship it, then make it better"
-```
-
-
+<td valign="top"><b>Languages</b></td>
+<td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/javascript-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/javascript-light.svg" alt="JavaScript" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/typescript-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/typescript-light.svg" alt="TypeScript" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/python-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/python-light.svg" alt="Python" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/java-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/java-light.svg" alt="Java" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/c-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/c-light.svg" alt="C" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/cpp-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/cpp-light.svg" alt="C++" height="30"></picture>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Frontend</b></td>
+<td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/html-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/html-light.svg" alt="HTML" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/css-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/css-light.svg" alt="CSS" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/react-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/react-light.svg" alt="React" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/nextjs-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/nextjs-light.svg" alt="Next.js" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/tailwind-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/tailwind-light.svg" alt="Tailwind CSS" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/vite-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/vite-light.svg" alt="Vite" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/threejs-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/threejs-light.svg" alt="Three.js" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/gsap-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/gsap-light.svg" alt="GSAP" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/framermotion-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/framermotion-light.svg" alt="Framer Motion" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/tanstackquery-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/tanstackquery-light.svg" alt="TanStack Query" height="30"></picture>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Backend</b></td>
+<td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/nodejs-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/nodejs-light.svg" alt="Node.js" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/supabase-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/supabase-light.svg" alt="Supabase" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/firebase-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/firebase-light.svg" alt="Firebase" height="30"></picture>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Database</b></td>
+<td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/postgresql-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/postgresql-light.svg" alt="PostgreSQL" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/sqlite-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/sqlite-light.svg" alt="SQLite" height="30"></picture>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Security</b></td>
+<td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/wireshark-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/wireshark-light.svg" alt="Wireshark" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/burpsuite-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/burpsuite-light.svg" alt="Burp Suite" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/nmap-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/nmap-light.svg" alt="Nmap" height="30"></picture>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Hardware</b></td>
+<td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/arduino-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/arduino-light.svg" alt="Arduino" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/esp32-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/esp32-light.svg" alt="ESP32" height="30"></picture>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Tools</b></td>
+<td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/figma-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/figma-light.svg" alt="Figma" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/claude-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/claude-light.svg" alt="Claude" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/git-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/git-light.svg" alt="Git" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/github-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/github-light.svg" alt="GitHub" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/docker-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/docker-light.svg" alt="Docker" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/linux-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/linux-light.svg" alt="Linux" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/vercel-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/vercel-light.svg" alt="Vercel" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/netlify-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/netlify-light.svg" alt="Netlify" height="30"></picture>
 </td>
 </tr>
 </table>
 
-<br/>
+### Contact
 
-##  Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts&theme=dark" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind&theme=dark" />
-
-**Backend & Data**
-
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,firebase&theme=dark" />
-
-**Tools & Hardware**
-
-<img src="https://skillicons.dev/icons?i=git,github,figma,arduino&theme=dark" />
-
-</div>
-
-<br/>
-
-## GitHub Activity
-
-<div align="center">
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yugeshweb&theme=dark&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" width="48%"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yugeshweb&theme=react-dark&hide_border=true&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&area_color=00ff9c" width="97%"/>
-
-</div>
-
-<br/>
-
-## Contribution Graph
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/output/github-contribution-grid-snake.svg" width="97%" alt="snake contribution graph"/>
-
-</div>
-
-<br/>
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:yugeshweb@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c&labelColor=0d1117" /></a>
-<a href="https://github.com/yugeshweb"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c&labelColor=0d1117" /></a>
-<a href="https://linkedin.com/in/yugeshweb"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c&labelColor=0d1117" /></a>
-<a href="https://instagram.com/yugeshweb"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=00ff9c&labelColor=0d1117" /></a>
-<a href="https://youtube.com/@yugeshweb"><img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=00ff9c&labelColor=0d1117" /></a>
-<a href="https://x.com/yugeshweb"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=00ff9c&labelColor=0d1117" /></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=yugeshweb&style=for-the-badge&color=00ff9c&labelColor=0d1117&label=PROFILE+VIEWS" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1f29,100:0d1117&height=100&section=footer" width="100%"/>
-
-</div>
+<a href="https://yugeshweb.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/website-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/website-light.svg" alt="yugeshweb.com" height="30"></picture></a>
+<a href="https://linkedin.com/in/yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/linkedin-light.svg" alt="LinkedIn" height="30"></picture></a>
+<a href="mailto:yugeshweb@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/email-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/email-light.svg" alt="Email" height="30"></picture></a>
+<a href="https://x.com/yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/x-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/x-light.svg" alt="X" height="30"></picture></a>
+<a href="https://instagram.com/yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/instagram-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/instagram-light.svg" alt="Instagram" height="30"></picture></a>
+<a href="https://youtube.com/@yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/youtube-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/youtube-light.svg" alt="YouTube" height="30"></picture></a>

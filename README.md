@@ -87,12 +87,3 @@
 </tr>
 </tbody>
 </table>
-
-### Contact
-
-<a href="https://yugeshweb.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/website-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/website-light.svg" alt="yugeshweb.com" height="30"></picture></a>
-<a href="https://linkedin.com/in/yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/linkedin-light.svg" alt="LinkedIn" height="30"></picture></a>
-<a href="mailto:yugeshweb@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/email-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/email-light.svg" alt="Email" height="30"></picture></a>
-<a href="https://x.com/yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/x-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/x-light.svg" alt="X" height="30"></picture></a>
-<a href="https://instagram.com/yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/instagram-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/instagram-light.svg" alt="Instagram" height="30"></picture></a>
-<a href="https://youtube.com/@yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/youtube-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/youtube-light.svg" alt="YouTube" height="30"></picture></a>

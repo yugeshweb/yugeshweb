@@ -3,6 +3,7 @@
 ### Tech stack
 
 <table>
+<tbody>
 <tr>
 <td valign="top"><b>Languages</b></td>
 <td>
@@ -14,6 +15,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/cpp-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/cpp-light.svg" alt="C++" height="30"></picture>
 </td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td valign="top"><b>Frontend</b></td>
 <td>
@@ -26,6 +29,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/threejs-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/threejs-light.svg" alt="Three.js" height="30"></picture>
 </td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td valign="top"><b>Backend</b></td>
 <td>
@@ -34,6 +39,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/firebase-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/firebase-light.svg" alt="Firebase" height="30"></picture>
 </td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td valign="top"><b>Database</b></td>
 <td>
@@ -41,6 +48,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/sqlite-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/sqlite-light.svg" alt="SQLite" height="30"></picture>
 </td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td valign="top"><b>Security</b></td>
 <td>
@@ -49,6 +58,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/nmap-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/nmap-light.svg" alt="Nmap" height="30"></picture>
 </td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td valign="top"><b>Hardware</b></td>
 <td>
@@ -56,6 +67,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/esp32-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/esp32-light.svg" alt="ESP32" height="30"></picture>
 </td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td valign="top"><b>Tools</b></td>
 <td>
@@ -69,6 +82,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/netlify-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/netlify-light.svg" alt="Netlify" height="30"></picture>
 </td>
 </tr>
+</tbody>
 </table>
 
 ### Open source contributions

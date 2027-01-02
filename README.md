@@ -75,12 +75,12 @@
 
 <table>
 <tr>
-<td><b><a href="https://github.com/open-telemetry">OpenTelemetry</a></b></td>
-<td><a href="https://github.com/search?q=author%3Ayugeshweb+is%3Apr+is%3Amerged+org%3Aopen-telemetry&amp;type=pullrequests">7 PRs merged</a></td>
+<td><a href="https://github.com/open-telemetry"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/opentelemetry-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/opentelemetry-light.svg" alt="OpenTelemetry" height="30"></picture></a></td>
+<td><a href="https://github.com/search?q=author%3Ayugeshweb+is%3Apr+is%3Amerged+org%3Aopen-telemetry&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/prs-opentelemetry-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/prs-opentelemetry-light.svg" alt="7 PRs merged" height="30"></picture></a></td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/pointblank-club">Point Blank</a></b></td>
-<td><a href="https://github.com/search?q=author%3Ayugeshweb+is%3Apr+is%3Amerged+org%3Apointblank-club&amp;type=pullrequests">5 PRs merged</a></td>
+<td><a href="https://github.com/pointblank-club"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/pointblank-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/pointblank-light.svg" alt="Point Blank" height="30"></picture></a></td>
+<td><a href="https://github.com/search?q=author%3Ayugeshweb+is%3Apr+is%3Amerged+org%3Apointblank-club&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/prs-pointblank-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/prs-pointblank-light.svg" alt="5 PRs merged" height="30"></picture></a></td>
 </tr>
 </table>
 

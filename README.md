@@ -97,10 +97,4 @@
 <td><a href="https://gitlab.com/groups/inkscape/-/merge_requests?scope=all&amp;state=merged&amp;author_username=yugeshweb"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/mrs-inkscape-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/mrs-inkscape-light.svg" alt="1 MR merged" height="30"></picture></a></td>
 </tr>
 </tbody>
-<tbody>
-<tr>
-<td><a href="https://github.com/pointblank-club"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/pointblank-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/pointblank-light.svg" alt="Point Blank" height="30"></picture></a></td>
-<td><a href="https://github.com/search?q=author%3Ayugeshweb+is%3Apr+is%3Amerged+org%3Apointblank-club&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/prs-pointblank-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/prs-pointblank-light.svg" alt="5 PRs merged" height="30"></picture></a></td>
-</tr>
-</tbody>
 </table>

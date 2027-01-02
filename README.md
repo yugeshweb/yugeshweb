@@ -71,6 +71,19 @@
 </tr>
 </table>
 
+### Open source contributions
+
+<table>
+<tr>
+<td><b><a href="https://github.com/open-telemetry">OpenTelemetry</a></b></td>
+<td><a href="https://github.com/search?q=author%3Ayugeshweb+is%3Apr+is%3Amerged+org%3Aopen-telemetry&amp;type=pullrequests">7 PRs merged</a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/pointblank-club">Point Blank</a></b></td>
+<td><a href="https://github.com/search?q=author%3Ayugeshweb+is%3Apr+is%3Amerged+org%3Apointblank-club&amp;type=pullrequests">5 PRs merged</a></td>
+</tr>
+</table>
+
 ### Contact
 
 <a href="https://yugeshweb.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/website-dark.svg"><img src="https://raw.githubusercontent.com/yugeshweb/yugeshweb/main/assets/tags/website-light.svg" alt="yugeshweb.com" height="30"></picture></a>
